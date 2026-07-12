@@ -6,4 +6,5 @@ Goals of this project:
 * easy to deploy (single python 3 script, standard library only)
 * quick (each IMAP server handled in its own thread)
 * **not a mail client**
-* suitable to embed in windowing systems, eg GNU screen & swaybar
+* suitable to embed in windowing systems, eg GNU screen, waybar & xbar.
+
