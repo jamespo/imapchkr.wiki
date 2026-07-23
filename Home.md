@@ -8,3 +8,10 @@ Goals of this project:
 * **not a mail client**
 * suitable to embed in windowing systems, eg GNU screen, waybar & xbar.
 
+# Deployment
+
+## xbar
+
+Set up the config file, test it by running imapchkr, then copy imapchkr into the xbar plugins folder:
+
+`cp imapchkr   ~/Library/Application\ Support/xbar/plugins/001-imap-checker.1m`
